@@ -1,0 +1,11 @@
+Model Information:
+* title:	Trainer Red - Pokémon (3D Sprite)
+* source:	https://sketchfab.com/3d-models/trainer-red-pokemon-3d-sprite-0cb27c180a874785a835a8ef2605f7bd
+* author:	MatiasH290 (https://sketchfab.com/matias029)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Trainer Red - Pokémon (3D Sprite)" (https://sketchfab.com/3d-models/trainer-red-pokemon-3d-sprite-0cb27c180a874785a835a8ef2605f7bd) by MatiasH290 (https://sketchfab.com/matias029) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
